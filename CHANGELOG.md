@@ -2,6 +2,12 @@
 
 Every version of Stage Clear, newest first.
 
+## 0.7 · Your own Google Drive
+- **Pick files from your Google Drive** when you send a post or a new round, with your folders, recent files and search.
+- **Clients see Drive files right in the approval page,** with no Google account needed.
+- **Only the files you pick** are ever shared with Stage Clear.
+- In early testing with invited creators.
+
 ## 0.6.2 · Safe and fair
 - **Security check passed.** Files sent through client links can't run as web pages, strong browser protections on every page, and limits against spam and abuse.
 - **No more Google Fonts.** Fonts come from our own site, so no visitor data goes to Google.

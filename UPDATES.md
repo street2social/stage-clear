@@ -4,6 +4,14 @@ Short notes on what we're building, newest first.
 
 ---
 
+### 18 Dec 2026 · Bring your own Google Drive
+
+Your files can now stay where they already live. When you send a post, tap Google Drive, pick the file from your own folders, and your client sees it right in the approval page. No re-uploading, no Stage Clear storage used.
+
+We only ever see the files you pick, never the rest of your Drive. It's in early testing with a few creators first. Dropbox is next.
+
+---
+
 ### 18 Dec 2026 · Safer, fairer, and still yours
 
 We gave Stage Clear a full security check. Files your clients send can never run as a web page, every page now has strong browser protections, and abuse limits keep shared links calm.

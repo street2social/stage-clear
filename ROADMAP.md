@@ -4,7 +4,7 @@ What we're working on, roughly in order. Plans can change as we learn from creat
 
 ## Next
 - **Stage Clear in more languages on the website**
-- **Bring your own storage:** connect Google Drive, Dropbox or your own cloud, for as much space as you want
+- **Bring your own storage:** Google Drive is here (in testing). Dropbox and OneDrive next.
 - **A home for the community**
 
 ## Soon
