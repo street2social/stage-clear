@@ -2,6 +2,13 @@
 
 Every version of Stage Clear, newest first.
 
+## 0.6.2 · Safe and fair
+- **Security check passed.** Files sent through client links can't run as web pages, strong browser protections on every page, and limits against spam and abuse.
+- **No more Google Fonts.** Fonts come from our own site, so no visitor data goes to Google.
+- **Clear privacy page and Impressum**, linked from every page.
+- **The community form asks before we email you.**
+- **Better with a keyboard,** and easier-to-read status badges.
+
 ## 0.6 · Bonus Stage
 - **Cute invoices and money tracking.** Set up once for your country, then turn approved posts into invoices.
 - **Bill anyone, as anyone:** individuals, freelancers or companies, as yourself or as your company.

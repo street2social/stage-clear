@@ -4,6 +4,16 @@ Short notes on what we're building, newest first.
 
 ---
 
+### 18 Dec 2026 · Safer, fairer, and still yours
+
+We gave Stage Clear a full security check. Files your clients send can never run as a web page, every page now has strong browser protections, and abuse limits keep shared links calm.
+
+We also stopped using Google Fonts. Our fonts now come from our own site, so your visit isn't shared with anyone. There's a clear privacy page, an Impressum, and the community form only emails you if you say yes.
+
+And it works better with a keyboard. Next up: connect your own Google Drive.
+
+---
+
 ### 18 Dec 2026 · Introducing the Bonus Stage
 
 You cleared the stage. Now keep track of your coins.
