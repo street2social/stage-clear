@@ -67,3 +67,7 @@ Stage Clear got a real front door, and the start of a community of creators who 
 ### Dec 2026 · Stage Clear goes live
 
 One private link per post. Clients approve, comment or draw right on it, with no app and no login. Invite-only beta, free while we build it together.
+## Voice notes fixed (24 Dec 2026)
+
+Voice notes from clients now play everywhere, including iPhone, show their length (for example "Voice note · 0:03"), and can be skipped through.
+
