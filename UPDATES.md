@@ -4,6 +4,18 @@ Short notes on what we're building, newest first.
 
 ---
 
+### 24 Dec 2026 · Plans, and a thank-you for joining early
+
+Stage Clear stays free to start. When plans open, there will be three:
+
+- **Free:** 3 clients, 3 invoices a month, 2 GB. Client links show a small "Made with Stage Clear".
+- **Pro:** €48 a year (or €6 a month). Unlimited clients and invoices, 50 GB, only your name and logo on client links.
+- **Studio:** €144 a year (or €18 a month). 200 GB, with team members and your own link domain coming soon.
+
+Everyone who joins during the beta gets the **founding offer: Pro for €29 a year for your first 2 years.** Until plans open, everything stays free and unlocked.
+
+---
+
 ### 18 Dec 2026 · Bring your own Google Drive
 
 Your files can now stay where they already live. When you send a post, tap Google Drive, pick the file from your own folders, and your client sees it right in the approval page. No re-uploading, no Stage Clear storage used.

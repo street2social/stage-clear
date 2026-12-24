@@ -2,6 +2,12 @@
 
 Every version of Stage Clear, newest first.
 
+## 0.8 · Plans
+- **Free, Pro and Studio plans,** with yearly billing first and two months free.
+- **Founding offer:** Pro for €29 a year for your first 2 years, for everyone in the beta.
+- **Everything stays free and unlocked** until plans open. Nothing can be charged yet.
+- See your plan and what you've used in Settings.
+
 ## 0.7 · Your own Google Drive
 - **Pick files from your Google Drive** when you send a post or a new round, with your folders, recent files and search.
 - **Clients see Drive files right in the approval page,** with no Google account needed.
