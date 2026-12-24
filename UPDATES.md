@@ -4,6 +4,12 @@ Short notes on what we're building, newest first.
 
 ---
 
+### 24 Dec 2026 · We have a home: stage-clear.com
+
+Stage Clear now lives at **[stage-clear.com](https://stage-clear.com)**. Old links still work: they take you to the new address automatically, so every client link you've already sent keeps opening. If you were signed in before, sign in once more on the new address.
+
+---
+
 ### 24 Dec 2026 · Plans, and a thank-you for joining early
 
 Stage Clear stays free to start. When plans open, there will be three:

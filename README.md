@@ -8,7 +8,7 @@ Send your post, reel or design as one private link.<br>
 Your client taps Approve, or circles exactly what to change, right on it.<br>
 No app and no login for them. No lost WhatsApp threads.
 
-**[Try the live demo](https://stage-clear.pages.dev/app?demo)** · **[stage-clear.pages.dev](https://stage-clear.pages.dev)** · **[Latest updates](UPDATES.md)**
+**[Try the live demo](https://stage-clear.com/app?demo)** · **[stage-clear.com](https://stage-clear.com)** · **[Latest updates](UPDATES.md)**
 
 ![Stage Clear](media/stage-clear.jpg)
 
